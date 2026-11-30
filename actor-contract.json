@@ -1,0 +1,66 @@
+{
+  "actor": "deepmine/tiktok-scraper",
+  "verifiedOnUtc": "2026-11-30",
+  "defaultBuild": "0.4.2",
+  "inputFields": [
+    "hashtags",
+    "resultsPerInput"
+  ],
+  "outputFields": {
+    "videoId": {
+      "type": "string"
+    },
+    "url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "creator": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "caption": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "plays": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "likes": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "postedAt": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "pricingEffectiveSince": "2026-11-02T19:19:34.392Z",
+  "events": [
+    {
+      "key": "apify-default-dataset-item",
+      "name": "Video",
+      "description": "One TikTok video in your dataset.",
+      "usdPerEvent": {
+        "FREE": "0.00035",
+        "BRONZE": "0.00029",
+        "SILVER": "0.00025",
+        "GOLD": "0.00019",
+        "PLATINUM": "0.00019",
+        "DIAMOND": "0.00019"
+      }
+    }
+  ]
+}
