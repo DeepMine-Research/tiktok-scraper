@@ -96,7 +96,7 @@ USD per 1,000 events, checked on 2026-11-30 (UTC). Your Apify plan determines th
 
 | Event | FREE | BRONZE | SILVER | GOLD | PLATINUM | DIAMOND | When charged |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| Video | $0.35 | $0.29 | $0.25 | $0.19 | $0.19 | $0.19 | One TikTok video in your dataset. |
+| Video | $0.25 | $0.25 | $0.22 | $0.19 | $0.19 | $0.19 | One TikTok video in your dataset. |
 
 ## MCP
 
